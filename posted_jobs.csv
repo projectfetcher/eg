@@ -1,4 +1,55 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Senior SAP Integration Engineer,Full-time,Bachelor's Degree,3 - 5 Years,القاهرة مصر,Information Technology,2026-11-16,2027-03-18,"Department: Integration Factory, Digital & Technology Platform Services. Location: Cairo, Egypt. We are hiring a Senior Integration Engineerwho is a strong hands-on builder and a technical multiplier: you will deliver complex integrations, lead or heavily contribute to solution design, raise engineering quality through reviews and mentoring, and ensure integrations are reliable and supportable in production. This is a senior engineering role with real ownership. You are expected to turn design intent into working, stable integrations, proactively reduce operational risk, and help the team improve how we build and run integrations. YOUR KEY RESPONSIBILITIES:
+
+• Design and implement complex integrations across middleware and event-driven platforms
+
+• Own end-to-end implementation quality: integration patterns, mappings, error handling, retries, security and auth, scalability, and operability readiness
+
+• Perform high-signal design and code/config reviews to ensure maintainability, performance, and consistency with standards
+
+• Mentor other engineers through practical guidance: pairing, design walkthroughs, review feedback, and troubleshooting patterns
+
+• Support production troubleshooting and escalations; prioritize root-cause fixes over workarounds
+
+• Collaborate with Architects and Product to clarify requirements, resolve constraints, and shape implementable solution
+
+• Ensure reliable operation of business-critical services by meeting agreed SLAs, optimizing performance and availability, and driving rapid incident resolution with a strong focus on incident & ticket volume reduction and MTTR reduction
+
+• Monitor, troubleshoot, and continuously improve production systems, leveraging operational insights, automation, and root cause analysis to enhance service stability, resilience, and user experience ARE THESE YOUR SECRET INGREDIENTS?
+
+• Bachelor's degree in Information Technology, Computer Science, or related field.
+
+• 5+ years in integration engineering or software engineering with strong integration exposure
+
+• Hands-on experience with APIs (REST/SOAP/OData) and messaging/event-driven integration concepts
+
+• Experience with an integration platform such as SAP CPI or equivalent (Mule Soft, Azure Integration Services, etc.)
+
+• Scripting for integrations — Groovy, Java Script, or similar
+
+• Strong troubleshooting mindset and ability to communicate clearly across engineering, product, and operations
+
+• Excellent problem-solving and debugging skills.
+
+• Excellent spoken and written English
+
+• Communication, organizational and analytical skills Nice to Have:
+
+• Experience with API gateways, event streaming (Kafka / Event Mesh), and observability practices (monitoring, logging, alerting)
+
+• Strong CI/CD discipline, automated quality gates, and release readiness practices
+
+• Experience with delivery tooling (Azure Dev Ops, Jira, Service Now) and agile delivery frameworks
+
+• Experience mentoring or formally leading junior or mid-level engineers ABOUT YOUR NEW TEAM: We are Coca-Cola Hellenic, a growth-focused consumer goods business and strategic bottling partner of the Coca-Cola Company. We bottle, distribute and sell an unrivalled range of products in 29 markets in Europe, Africa and Eurasia. As we do, we create value for all stakeholders, support socio-economic growth and build a more positive environmental impact. We bring together more than 30, 000 people from over 70 nationalities, coming from five continents. The diversity of our markets, from mature to emerging economies, provides a wide range of attractive opportunities for growth. We nurture our talents. We give opportunities to people across all functions and levels, as well as different geographies, backgrounds and education. We are willing to take a risk on the people we believe in, even if they don’t have the perfect experience. We have faith in what every person can be. And although we have so much to be proud of, we always stay humble. We believe the real magic happens – for us and for you – when we OPEN UP. AT COCA-COLA HBC, DIVERSITY HELPS US THRIVEAt Coca-Cola HBC, we are an inclusive employer that thrives on diversity. This means our environment provides equal opportunities for all, regardless of race, color, religion, age, disability, sexual orientation, or gender identity. Join us in nurturing a culture where everyone belongs and contributes to our collective success.",http://www.coca-colahellenic.com,https://ch.linkedin.com/company/coca-cola-hbc,Coca-Cola HBC,https://media.licdn.com/dms/image/v2/D4E0BAQHxN8CVWRrugw/company-logo_200_200/B4EZUUZqwfHgAM-/0/1739804028556/coca_cola_hbc_logo?e=2147483647&v=beta&t=cf2lPUosr4Vor90t01xkGE4Y2y9ONuJMaC2YZwpKryE,,,,http://www.coca-colahellenic.com,,"Coca-Cola HBC is a growth-focused consumer packaged goods business and strategic bottling partner of The Coca-Cola Company. Our business was founded in Nigeria in 1951, and this year we celebrate our 75th anniversary. 
+
+We open up moments that refresh us all, by creating value for our stakeholders and supporting the socio-economic development of the communities in which we operate. With a vision to be the leading 24/7 beverage partner, we offer drinks for all occasions around the clock. Following the completion of our acquisition of a majority stake in Coca-Cola Beverages Africa in 2026, we now work together with our customers to serve more than 1.2 billion consumers across 43 markets in Europe and Africa. 
+
+Our portfolio is one of the strongest, broadest and most flexible in the beverage industry, with consumer-leading brands across the sparkling, adult sparkling, juice, water, sport, energy, ready-to-drink tea, coffee, and premium spirits categories, with snacks as an additional offering. Our products include Coca-Cola, Coca-Cola Zero Sugar, Fanta, Sprite, Schweppes, Kinley, Costa Coffee, Caffè Vergnano, Valser, Romerquelle, Dasani and other water brands, FuzeTea, Powerade, Cappy, Monster Energy, Finlandia Vodka, The Macallan, Jack Daniel's and Plazma. 
+
+We foster an open and inclusive work environment for approximately 50,000 employees and believe that a positive environmental impact is integral to our future growth. We are among the leaders of the global beverage industry across major sustainability benchmarks, including the Dow Jones Best-in-Class Indices, CDP, MSCI ESG, FTSE ESG and ISS ESG. 
+
+Coca-Cola HBC is listed on the London Stock Exchange (LSE: CCH), Euronext Athens (Euronext Athens: EEE) and the Johannesburg Stock Exchange (JSE: CHB). For more information, please visit https://www.coca-colahellenic.com",https://eg.linkedin.com/jobs/view/senior-sap-integration-engineer-at-coca-cola-hbc-4490419248,2027-03-18,
 Senior Structural BIM Technician/Modeler,Full-time,Master's Degree,1 - 2 Years,القاهرة القاهرة الجديدة مصر,Construction,2026-12-14,2027-03-18,"Due to the continuing success and growth of our AESG team, a fantastic opportunity has opened up at our award-winning Specialist Consultancy, Engineering and Advisory Firm. We are headquartered in London, Riyadh, Singapore and Dubai, Cape Town, Cairo & Sydney working throughout the Middle East, Europe and Asia. Our areas of expertise are represented in four core verticals: Building Engineering, Planning and Infrastructure, Strategy and Advisory and Commissioning, Handover and Asset Management. We pride ourselves in being leaders in the industry in each of the services that we offer. We have one of the largest dedicated team with decades of cumulative experience in sustainable design, fire and life safety, cost management, façade engineering, commissioning, building performance, waste management, environmental consultancy, carbon management and acoustics. Role Summary As a Senior BIM Technician at AESG you will take ownership of complex structural BIM modelling tasks and deliverables, working with greater independence while supporting the BIM Manager and mentoring junior technicians on model production and standards. Responsibilities Develop and take ownership of complex structural BIM models and associated 2 D deliverables with minimal supervision. Lead the production of drawings, sheets, schedules, and details for allocated packages or work areas. Mentor and check the work of BIM technicians and junior technicians, providing guidance on modelling technique and standards. Support multidisciplinary coordination, including clash detection reviews and resolution of model conflicts. Perform model audits, quality checks, and warnings management to maintain model health. Liaise directly with engineers to confirm design intent for complex or non-standard structural elements. Support the BIM Coordinator with submission packages, drawing issue schedules, and CDE workflows. Contribute to the training and onboarding of new BIM staff. Qualifications Diploma or degree in Civil / Structural Engineering, Architecture, or related discipline. 2–4 years of structural BIM / Revit experience. Strong knowledge of Revit-based structural documentation and detailing conventions. Proven experience producing complex structural models and coordinating with multidisciplinary teams. Familiarity with Dynamo, Grasshopper, or other automation tools an advantage. Strong attention to detail, mentoring ability, and capacity to work with minimal supervision.",http://www.aesg.com,https://uk.linkedin.com/company/aesg,AESG,https://aesg.com/wp-content/uploads/2026/02/AESG_Logo_White-300x87.webp,Construction,2010,Partnership,http://www.aesg.com,"London, London","AESG is an international Consultancy, Engineering and Advisory firm committed to driving sustainability in the built environment and beyond. With the highest calibre leadership team in our field, we pair technical knowledge with practical experience to provide hands-on, bespoke strategic solutions to our clients.
 
 We have one of the largest dedicated specialist consultancy teams working on projects within the building, urban planning, infrastructure and strategic advisory sectors. With decades of cumulative experience, our team offers specialist expertise in sustainable design, sustainable engineering, fire and life safety, façade engineering, commissioning, digital delivery, waste management, environmental consultancy, strategy and advisory, cost management, security consultancy and acoustics. 
